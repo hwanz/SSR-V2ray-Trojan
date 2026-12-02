@@ -1,6 +1,6 @@
 # 2026 翻墙机场推荐（持续更新）
 
-最后更新时间：2026-11-25    
+最后更新时间：2026-12-02    
 
 这里整理了我目前觉得值得推荐的翻墙机场，包括 IEPL 专线机场、AnyTLS 机场、中转机场、Shadowsocks 机场等，会持续更新。
 
@@ -540,51 +540,6 @@ TG频道和群组：无
 
 
 
-<!-- <a name="八灯塔加速器30/月120G"></a>
-
-### 八、灯塔加速器(专线|Vless|30/月120G)
-
-灯塔加速器是Vless（reality）海外中转+专线机场。采用订阅+客户端专属线路模式         
-第三方客户端订阅是海外中转，客户端是专线，客户端端内线路配备ucloud BGP专线+三线IEPL动态负载。全平台客户端包括TVOS、Linux、RouterOS（Openwrt和梅林）       
-观察了挺久，端内稳定性还可以。有问题找客服    
- 
->注册有试用，试用只能使用客户端      
-支持24小时无条件退款，流量超过10%不退      
-开业时间：202608      
-老板肉身：海外
-已支持按量计费模式，用多少扣多少，最低10元起充，流量价格为0.85/G     
-历史测速：<a href="https://jichangcesu.com/dengta.html" target="_blank">拓扑结构和测速</a>
-
-
-
-**适合：**
-- 担心跑路，可周付   
-- 想找不满意可退款的  
-- 对稳定性要求高  
-- 需要按量付费  
-- 不建议购买人群：不想使用他家客户端用户,第三方客户端的节点稳定性待观察    
-
-#### 官网：
-[灯塔加速器官网](https://www.dengta12.com/reg?ref=BVdSMT45&utm_source=invite&utm_medium=referral&utm_campaign=web)
-
-
-#### 套餐： 
-
-| 套餐价格 | 流量 | 限速 |
-| ---- | ---- | ---- |
-| 年付120 | 60GG/月 | 限速100M |
-| 30  元/月 | 120GG/月 | 限速200M |
-| 28/周；68元/月 | 300G/月 | 限速300 |
-| 66/周；138元/月 | 800G/月 |  限速500M|
- 
-按量计费:用多少扣多少，最低10元起充，流量价格为0.85/G    
-
-**测速：**
-<details>
- <summary>测速图，点击展开</summary>
-<img src="https://jichangcesu.com/uploads/vpn/dengta.webp"  width = "90%"  align=center  alt="灯塔加速器晚高峰测速" />
-</details>
- -->
 
 
 <a name="八海獭机场中转Trojan25元每季50G每月"></a>
@@ -707,13 +662,58 @@ vip3:800G/月| 880/年
 </details>
 
 
+<a name="十灯塔加速器30/月120G"></a>
+
+### 十、灯塔加速器(专线|Vless|30/月120G)
+
+灯塔加速器是Vless（reality）海外中转+专线机场。采用订阅+客户端专属线路模式         
+第三方客户端订阅是海外中转，客户端是专线，客户端端内线路配备ucloud BGP专线+三线IEPL动态负载。全平台客户端包括TVOS、Linux、RouterOS（Openwrt和梅林）       
+观察了挺久，端内稳定性还可以。有问题找客服    
+ 
+>注册有试用，试用只能使用客户端      
+支持24小时无条件退款，流量超过10%不退      
+开业时间：202608      
+老板肉身：海外
+已支持按量计费模式，用多少扣多少，最低10元起充，流量价格为0.85/G     
+历史测速：<a href="https://jichangcesu.com/dengta.html" target="_blank">拓扑结构和测速</a>
 
 
 
-<a name="十老猫云机场海外中转Anytls45每季50G每月)"></a>
+**适合：**
+- 担心跑路，可周付   
+- 想找不满意可退款的  
+- 对稳定性要求高  
+- 需要按量付费  
+- 不建议购买人群：不想使用他家客户端用户,第三方客户端的节点稳定性待观察    
+
+#### 官网：
+[灯塔加速器官网](https://www.dengta12.com/reg?ref=BVdSMT45&utm_source=invite&utm_medium=referral&utm_campaign=web)
+
+
+#### 套餐： 
+
+| 套餐价格 | 流量 | 限速 |
+| ---- | ---- | ---- |
+| 年付120 | 60GG/月 | 限速100M |
+| 30  元/月 | 120GG/月 | 限速200M |
+| 28/周；68元/月 | 300G/月 | 限速300 |
+| 66/周；138元/月 | 800G/月 |  限速500M|
+ 
+按量计费:用多少扣多少，最低10元起充，流量价格为0.85/G    
+
+**测速：**
+<details>
+ <summary>测速图，点击展开</summary>
+<img src="https://jichangcesu.com/uploads/vpn/dengta.webp"  width = "90%"  align=center  alt="灯塔加速器晚高峰测速" />
+</details>
+
+
+
+
+<a name="十一老猫云机场海外中转Anytls45每季50G每月)"></a>
 
  
-### 十、老猫云机场(海外中转|Anytls|45/季50G/月)
+### 十一、老猫云机场(海外中转|Anytls|45/季50G/月)
 
 **一句话评价：**
 
@@ -764,9 +764,9 @@ TG频道和群：无
 </details>
 
 
-<a name="十一kycloud机场iepl专线ss150年120g"></a>
+<a name="十二kycloud机场iepl专线ss150年120g"></a>
 
-### 十一、Kycloud机场(IEPL专线|Anytls|150元/年10G/月)          
+### 十二、Kycloud机场(IEPL专线|Anytls|150元/年10G/月)          
 
 **一句话评价：**
 
@@ -831,10 +831,10 @@ Team2 | 2T/月 | 885/季度
 
  
 
-<a name="十二Just My Socks机场直连机场VLESS Reality 5.88美元/月500GB"></a>
+<a name="十三Just My Socks机场直连机场VLESS Reality 5.88美元/月500GB"></a>
 
 
-### 十二、Just My Socks机场(直连机场|VLESS Reality|5.88美元/月500GB)  
+### 十三、Just My Socks机场(直连机场|VLESS Reality|5.88美元/月500GB)  
 
 **一句话评价：**
 
